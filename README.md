@@ -4,7 +4,7 @@
 >
 > 专为 **《鸣潮》bilibili 服**旧版登录页编写，也可用于其他同类老 CEF 登录窗口。
 >
-> [English README](README.en.md)
+> [English README](README_en.md)
 
 ---
 
